@@ -236,7 +236,7 @@ button:active {
 }
 
 /* =========================================================
-우표 검색 - 제목
+페이지 제목
 ========================================================= */
 
 .search-title {
@@ -248,48 +248,7 @@ button:active {
 }
 
 /* =========================================================
-우표 검색 - 검색창
-========================================================= */
-.search-box {
-    display: flex;
-    gap: 10px;
-    margin-bottom: 18px;
-}
-
-.search-input {
-    flex: 1;
-    min-width: 0;
-    padding: 15px;
-    font-family: 'DungGeunMo', sans-serif;
-    font-size: 22px;
-    border: 4px solid #8BD3DD;
-    box-shadow: 5px 5px 0 #5AA9B8;
-    outline: none;
-}
-
-.search-input:focus {
-    border-color: #FFB5E8;
-    box-shadow: 5px 5px 0 #D65DB1;
-}
-
-.search-button {
-    flex-shrink: 0;
-    padding: 12px 18px;
-    font-family: 'DungGeunMo', sans-serif;
-    font-size: 20px;
-    border: 4px solid #4B4453;
-    background: #B8F2E6;
-    box-shadow: 5px 5px 0 #4B4453;
-    cursor: pointer;
-}
-
-.search-button:active {
-    transform: translate(3px, 3px);
-    box-shadow: 2px 2px 0 #4B4453;
-}
-
-/* =========================================================
-우표 검색 - 검색 결과 정보
+상태 정보
 ========================================================= */
 
 .search-info {
@@ -299,107 +258,7 @@ button:active {
 }
 
 /* =========================================================
-우표 검색 - 색상 필터
-========================================================= */
-
-.color-filter {
-    margin: 14px 0 20px;
-    padding: 14px;
-    background: #FFFFFF;
-    border: 3px solid #4B4453;
-    box-shadow: 4px 4px 0 #4B4453;
-}
-
-.color-filter-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    margin-bottom: 12px;
-}
-
-.color-filter-title {
-    font-size: 18px;
-}
-
-.color-filter-clear {
-    padding: 5px 9px;
-    font-size: 14px;
-    border: 2px solid #4B4453;
-    box-shadow: 2px 2px 0 #4B4453;
-    background: #FFD6A5;
-}
-
-.color-filter-clear:disabled {
-    opacity: 0.45;
-    cursor: default;
-}
-
-.color-filter-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.color-filter-button {
-    width: 34px;
-    height: 34px;
-    padding: 0;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: #FFFFFF;
-    border: 3px solid #4B4453;
-    border-radius: 50%;
-    box-shadow: 3px 3px 0 #4B4453;
-    cursor: pointer;
-}
-
-.color-filter-button:active {
-    transform: translate(2px, 2px);
-    box-shadow: 1px 1px 0 #4B4453;
-}
-
-.color-filter-button.selected {
-    background: #B8F2E6;
-    box-shadow: 1px 1px 0 #4B4453;
-    transform: translate(2px, 2px);
-}
-
-.color-filter-button .stamp-color-dot {
-    width: 16px;
-    height: 16px;
-    border: 1px solid rgba(0, 0, 0, 0.2);
-}
-
-/* =========================================================
-우표 검색 - 관련 키워드
-========================================================= */
-
-.related-keywords {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 25px;
-}
-
-.keyword-button {
-    padding: 8px 12px;
-    font-family: 'DungGeunMo', sans-serif;
-    font-size: 17px;
-    background: #FFFFFF;
-    border: 3px solid #4B4453;
-    box-shadow: 3px 3px 0 #4B4453;
-    cursor: pointer;
-}
-
-.keyword-button:active {
-    transform: translate(2px, 2px);
-    box-shadow: 1px 1px 0 #4B4453;
-}
-
-/* =========================================================
-우표 검색 - 목록
+카드 목록
 ========================================================= */
 .stamp-list {
     display: flex;
@@ -408,7 +267,7 @@ button:active {
 }
 
 /* =========================================================
-우표 검색 - 카드
+카드
 ========================================================= */
 .stamp-card {
     width: 100%;
@@ -484,56 +343,8 @@ button:active {
 
 }
 
-.stamp-date,
-.stamp-value,
-.stamp-size {
-    font-size: 17px;
-
-    color: #777;
-
-}
-
 /* =========================================================
-우표 카드 - 태그
-카드 전체 너비 사용
-========================================================= */
-
-.stamp-tags {
-    width: 100%;
-
-    display: flex;
-    flex-wrap: wrap;
-
-    gap: 6px;
-
-    margin-top: 14px;
-    padding-top: 12px;
-
-    border-top: 1px dashed rgba(0, 0, 0, 0.15);
-
-}
-
-.stamp-tag {
-    display: inline-block;
-
-    padding: 5px 9px;
-
-    font-size: 12px;
-
-    line-height: 1.2;
-
-    white-space: nowrap;
-
-    background: #CDEAC0;
-
-    border: 2px solid #4B4453;
-
-    box-sizing: border-box;
-
-}
-
-/* =========================================================
-우표 검색 - 상태 화면
+상태 화면
 ========================================================= */
 
 .no-result {
@@ -619,19 +430,6 @@ button:active {
     }
 
 
-    /* 검색창 */
-
-    .search-input {
-        font-size: 20px;
-    }
-
-    .search-button {
-        font-size: 18px;
-
-        padding: 10px 14px;
-    }
-
-
     /* 우표 카드 */
 
     .stamp-card {
@@ -662,70 +460,12 @@ button:active {
 
     /* 우표 정보 */
 
-    .stamp-date,
-    .stamp-value,
-    .stamp-size,
     .stamp-design {
         font-size: 15px;
     }
 
 
-    /* 태그 */
-
-    .stamp-tags {
-        gap: 5px;
-
-        margin-top: 12px;
-        padding-top: 10px;
     }
-
-    .stamp-tag {
-        padding: 4px 7px;
-
-        font-size: 12px;
-    }
-
-
-}
-
-/* =========================================================
-우표 검색 - 색상 아이콘
-========================================================= */
-
-.stamp-color-tag {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 24px;
-    height: 24px;
-    padding: 0;
-    background: #FFFFFF;
-    border: 2px solid #4B4453;
-    border-radius: 50%;
-    box-sizing: border-box;
-}
-
-.stamp-color-dot {
-    display: block;
-    width: 13px;
-    height: 13px;
-    border-radius: 50%;
-}
-
-.stamp-color-red { background: #E74C3C; }
-.stamp-color-blue { background: #3498DB; }
-.stamp-color-yellow { background: #F1C40F; }
-.stamp-color-green { background: #2ECC71; }
-.stamp-color-orange { background: #E67E22; }
-.stamp-color-pink { background: #FF69B4; }
-.stamp-color-purple { background: #9B59B6; }
-.stamp-color-brown { background: #8B5A2B; }
-.stamp-color-black { background: #222222; }
-.stamp-color-white { background: #FFFFFF; border: 1px solid #999999; }
-.stamp-color-gray { background: #95A5A6; }
-.stamp-color-gold { background: #D4AF37; }
-.stamp-color-silver { background: #C0C0C0; }
-
 
 /* =========================================================
 맥시멈카드 알림
