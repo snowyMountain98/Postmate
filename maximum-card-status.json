@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "checkedAt": "2026-12-02T22:22:35.939Z",
+  "checkedAt": "2026-12-04T01:43:10.891Z",
   "sourceUrl": "https://service.epost.go.kr/stamp.RetrievePostagGoodsList.postal?svctype=9&targetRow=1&timediv=2000",
   "excludedStatuses": [
     "판매예정",
@@ -12,7 +12,7 @@
       "title": "[맥시멈카드] 대한민국 수출 1조 달러 달성",
       "price": "1,300",
       "issueDate": "2026.12.04",
-      "status": "판매예정",
+      "status": "판매완료",
       "url": "javascript:void(0);",
       "image": "https://image.epost.go.kr/service/upload/stamp/500394542_1.jpg"
     },
