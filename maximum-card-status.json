@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "checkedAt": "2026-12-04T01:43:10.891Z",
+  "checkedAt": "2026-12-05T08:46:05.806Z",
   "sourceUrl": "https://service.epost.go.kr/stamp.RetrievePostagGoodsList.postal?svctype=9&targetRow=1&timediv=2000",
   "excludedStatuses": [
     "판매예정",
