@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "checkedAt": "2026-12-08T11:37:08.151Z",
+  "checkedAt": "2026-12-09T12:19:00.842Z",
   "sourceUrl": "https://service.epost.go.kr/stamp.RetrievePostagGoodsList.postal?svctype=9&targetRow=1&timediv=2000",
   "excludedStatuses": [
     "판매예정",
@@ -24,15 +24,6 @@
       "status": "판매완료",
       "url": "javascript:void(0);",
       "image": "https://image.epost.go.kr/service/upload/stamp/50039432.jpg"
-    },
-    {
-      "id": "F39392",
-      "title": "[맥시멈카드]훈맹정음 반포 100주년",
-      "price": "1,300",
-      "issueDate": "2026.11.04",
-      "status": "판매완료",
-      "url": "javascript:void(0);",
-      "image": "https://image.epost.go.kr/service/upload/stamp/50039392.jpg"
     },
     {
       "id": "F35162",
